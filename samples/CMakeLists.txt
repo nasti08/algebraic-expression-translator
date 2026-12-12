@@ -1,0 +1,2 @@
+add_executable(sample_translator sample_translator.cpp)
+target_link_libraries(sample_translator PRIVATE translator)
